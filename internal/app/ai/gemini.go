@@ -52,7 +52,7 @@ func cleanJSON(raw string) string {
 func (g *GeminiClient) sendPrompt(ctx context.Context, prompt string) (string, error) {
 	result, err := g.client.Models.GenerateContent(
 		ctx,
-		"gemini-2.5-flash",
+		"gemini-flash-latest",
 		genai.Text(prompt),
 		&genai.GenerateContentConfig{
 			Temperature: genai.Ptr[float32](0),

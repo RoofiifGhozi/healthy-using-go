@@ -1,1 +1,25 @@
+# Environment
 .env
+.env.local
+.env.production
+
+# Go build output
+*.exe
+*.out
+/bin/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Test files
+test_api.js
